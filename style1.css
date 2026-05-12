@@ -1,0 +1,72 @@
+ 
+ h3{
+    text-align: center;
+ }
+ 
+ img{
+    border-radius: 80px;
+    padding: 10px;
+}
+p{
+    padding-top: 15px;
+}
+.bar {
+    border: 1px solid black;
+    height: 32px;
+    border-radius: 10px;
+    margin: 10px 0 10px 0;
+}
+.bar .html {
+    background-color: aqua;
+    display: inline-block;
+    width: 5%;
+    height: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+    
+.bar .html a {
+    text-decoration: none;
+    color: black;
+   
+}
+
+.bar .html:hover {
+    width: 80%;
+    transition: 3s;
+}
+.bar .matematika{
+    background-color: aqua;
+    display: inline-block;
+    width: 5%;
+    height: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+.bar .matematika a {
+    text-decoration: none;
+    color: black;
+  
+}
+.bar .matematika:hover {
+    width: 80%;
+    transition: 3s;
+}
+.bar .esport{
+    background-color: aqua;
+    display: inline-block;
+    width: 5%;
+    height: 30px;
+    border-radius: 10px;
+    text-align: center;
+
+}
+.bar .esport a {
+    text-decoration: none;
+    color: black;
+   
+}
+.bar .esport:hover {
+    width:90%;
+    transition: 3s;
+}
